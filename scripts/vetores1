@@ -1,0 +1,16 @@
+algoritmo "ex1"
+var
+   v: vetor[1..10] de inteiro
+   i: inteiro
+inicio
+   para i de 1 ate 10 faca
+      escreva("Digite um número: ")
+      leia(v[i])
+   fimpara
+
+
+   escreval("Números digitados:")
+   para i de 1 ate 10 faca
+      escreva(v[i], " ")
+   fimpara
+fimalgoritmo

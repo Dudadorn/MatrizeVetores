@@ -1,0 +1,19 @@
+
+algoritmo "ex2"
+var
+   v: vetor[1..5] de real
+   i: inteiro
+   soma: real
+inicio
+   soma <- 0
+
+
+   para i de 1 ate 5 faca
+      escreva("Digite um numero: ")
+      leia(v[i])
+      soma <- soma + v[i]
+   fimpara
+
+
+   escreval("Soma: ", soma)
+fimalgoritmoss
